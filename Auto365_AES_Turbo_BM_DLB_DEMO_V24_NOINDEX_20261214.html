@@ -1,11 +1,12 @@
-<!DOCTYPE html>
-<!-- AUTO365 | AES TURBO BM DLB | DEMO V24 | 2026-12-14 | PREVIEW ONLY -->
 
+<!DOCTYPE html>
+
+<!-- AUTO365 | AES TURBO BM DLB | DEMO V24 | 2026-12-14 | PREVIEW ONLY -->
 <html lang="vi">
 <head>
 <meta charset="utf-8"/>
-<meta name="robots" content="noindex,nofollow"/>
-<meta name="auto365-demo-revision" content="V24"/>
+<meta content="noindex,nofollow" name="robots"/>
+<meta content="V24" name="auto365-demo-revision"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Bi LED AES Turbo BM DLB: Thông số, công nghệ, sắp ra mắt</title>
 <meta content="Bi LED AES Turbo BM DLB sắp ra mắt: công suất Cos ~75W, Pha ~105W mỗi đèn, thiết kế DLB, lens AR và DRL bên hông. Xem cấu hình và hỏi thông tin tại Auto365." name="description"/>
@@ -40,6 +41,9 @@
     #dlb .dlb-filter-chip{transition:background-color .18s ease,border-color .18s ease}
     #dlb .dlb-fit-grid article,#dlb .dlb-alt-feature{transition:box-shadow .18s ease}
     #dlb .dlb-fit-grid article:hover,#dlb .dlb-alt-feature:hover{box-shadow:0 8px 22px rgba(16,24,40,.06)}
+    #dlb .dlb-price-box,#dlb .dlb-cost-panel,#dlb .dlb-mini-facts article{transition:box-shadow .24s ease,transform .24s ease,border-color .24s ease}
+    #dlb .dlb-price-box:hover,#dlb .dlb-cost-panel:hover,#dlb .dlb-mini-facts article:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(16,24,40,.07);border-color:#ebcdd1}
+    #dlb .dlb-btn:focus-visible,#dlb .dlb-filter-chip:focus-visible,#dlb summary:focus-visible{outline:2px solid #b5000e;outline-offset:3px}
     #dlb p{margin:0 0 12px}
     #dlb p:last-child{margin-bottom:0}
     #dlb h1,#dlb h2,#dlb h3{margin:0 0 14px;color:var(--text);line-height:1.28}
@@ -48,12 +52,13 @@
     #dlb h2::before{content:"";width:4px;height:32px;border-radius:99px;background:var(--red);flex:0 0 4px}
     #dlb h3{font-size:19px;font-weight:700}
     #dlb .dlb-section{padding:34px 0;border-top:1px solid var(--line);scroll-margin-top:24px}
-    #dlb .dlb-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 10px 30px rgba(16,24,40,.04)}
+    #dlb .dlb-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 10px 30px rgba(16,24,40,.04);transition:box-shadow .24s ease,transform .24s ease}
     #dlb .dlb-muted{color:var(--muted)}
     #dlb .dlb-crumb{padding:14px 0 18px;font-size:13px;color:var(--muted)}
     #dlb .dlb-crumb span{color:#475467}
 
-    #dlb .dlb-hero{
+    @keyframes dlb-reveal{from{opacity:.78;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+    #dlb .dlb-hero{animation:dlb-reveal .55s ease-out both;
       display:grid;
       grid-template-columns:minmax(0,1fr) minmax(0,1fr);
       gap:20px;
@@ -128,23 +133,26 @@
     #dlb tbody tr:last-child>*{border-bottom:0}
     #dlb .dlb-table-note{margin-top:14px;padding:16px 18px;border-radius:16px;background:#fff7f7;border:1px solid #f2dddd;color:#475467}
 
-    #dlb .dlb-pricing-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:16px;align-items:stretch}
-    #dlb .dlb-price-box{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;padding:24px;border-radius:18px;background:linear-gradient(145deg,#fff4f5,#fff);border:1px solid #f2d7da;min-width:0}
+    #dlb .dlb-pricing-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px;align-items:stretch}
+    #dlb .dlb-price-box{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:14px;padding:26px;border-radius:18px;background:linear-gradient(145deg,#fff4f5,#fff);border:1px solid #f2d7da;min-width:0}
     #dlb .dlb-price-box .dlb-kicker{margin:0}
     #dlb .dlb-price-value{display:flex;flex-direction:column;gap:4px}
     #dlb .dlb-price-value strong{font-size:clamp(30px,3.4vw,42px);line-height:1.1;color:var(--red)}
     #dlb .dlb-price-value span{font-size:14px;color:#475467}
     #dlb .dlb-price-box p{font-size:14px;color:#475467;margin:0}
-    #dlb .dlb-price-warranty{display:flex;align-items:center;gap:12px;border-top:1px solid #eddcdf;padding-top:12px;width:100%}
-    #dlb .dlb-price-warranty strong{font-size:20px;color:var(--red)}
+    #dlb .dlb-price-warranty{display:flex;align-items:center;gap:12px;width:100%}
+    #dlb .dlb-price-warranty strong{font-size:21px;color:var(--red);white-space:nowrap}
     #dlb .dlb-price-warranty span{font-size:14px}
-    #dlb .dlb-cost-panel{padding:22px;border:1px solid var(--line);border-radius:18px;min-width:0;background:#fff}
+    #dlb .dlb-cost-panel{display:flex;flex-direction:column;padding:24px 26px;border:1px solid var(--line);border-radius:18px;min-width:0;background:#fff}
     #dlb .dlb-cost-panel h3{font-size:18px;margin-bottom:8px}
     #dlb .dlb-cost-list{margin:0}
     #dlb .dlb-cost-list>div{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);align-items:center}
     #dlb .dlb-cost-list>div:last-child{border-bottom:0;padding-bottom:0}
     #dlb .dlb-cost-list dt{color:#475467;font-size:14px}
     #dlb .dlb-cost-list dd{font-size:14px;text-align:right}
+    #dlb .dlb-cost-warranty{margin-top:auto;padding-top:17px;border-top:1px solid var(--line)}
+    #dlb .dlb-cost-warranty .dlb-price-warranty{padding:13px 16px;border-radius:12px;background:var(--soft-red);margin-bottom:11px}
+    #dlb .dlb-cost-warranty .dlb-prelaunch-note{margin:0;line-height:1.55}
 
     #dlb .dlb-compare .dlb-table-wrap{border-radius:18px}
     #dlb .dlb-compare tbody td:last-child{background:#fff7f7;font-weight:700}
@@ -291,7 +299,7 @@
       #dlb .dlb-price-box{padding:18px}
     }
   
-    @media (prefers-reduced-motion:reduce){#dlb a,#dlb .dlb-btn,#dlb .dlb-filter-chip,#dlb .dlb-fit-grid article,#dlb .dlb-alt-feature{transition:none}}
+    @media (prefers-reduced-motion:reduce){#dlb .dlb-hero{animation:none}#dlb a,#dlb .dlb-btn,#dlb .dlb-filter-chip,#dlb .dlb-fit-grid article,#dlb .dlb-alt-feature,#dlb .dlb-card,#dlb .dlb-price-box,#dlb .dlb-cost-panel,#dlb .dlb-mini-facts article{transition:none}#dlb .dlb-price-box:hover,#dlb .dlb-cost-panel:hover,#dlb .dlb-mini-facts article:hover{transform:none}}
 
     #dlb .dlb-prelaunch-note{font-size:12px;line-height:1.6;color:#667085;margin-top:8px}
 </style>
@@ -424,7 +432,7 @@
 <div class="dlb-table-note">
         Nhiệt độ hoạt động và tuổi thọ là thông số công bố của sản phẩm. Tuổi thọ 30.000 giờ không đồng nghĩa bộ đèn được bảo đảm hoạt động liên tục trong khoảng thời gian này.
       </div></section>
-<section class="dlb-section" id="dlb-s3"><h2>AES Turbo BM DLB giá bao nhiêu?</h2><div class="dlb-pricing-layout"><div class="dlb-price-box"><span class="dlb-kicker">Giá thiết bị dự kiến · 12/2026</span><div class="dlb-price-value"><strong>11.000.000đ</strong><span>/cặp (2 đèn), chưa bao gồm VAT</span></div><p>Giá thiết bị tham khảo trước ra mắt là 11.000.000 đồng/cặp (2 đèn), chưa bao gồm VAT. Công lắp, pát, giắc điện và phụ kiện được báo riêng theo cấu hình từng xe. Giá áp dụng sẽ được Auto365 cập nhật khi sản phẩm chính thức mở bán.</p><div class="dlb-price-warranty"><strong>36 tháng</strong><span>Bảo hành sản phẩm theo thông tin AES Việt Nam và Auto365 cung cấp</span></div><p class="dlb-prelaunch-note">Thời hạn bảo hành sản phẩm được công bố là 36 tháng. Đơn vị tiếp nhận, điều kiện áp dụng, phạm vi công lắp và phụ kiện cần được xác nhận theo chính sách dành riêng cho Turbo BM DLB khi mở bán. Có thể liên hệ Auto365 qua hotline hoặc Zalo để được hướng dẫn đầu mối hỗ trợ.</p><div class="dlb-actions"><a class="dlb-btn primary" href="tel:0365365911">Hỏi thông tin sản phẩm</a><a class="dlb-btn alt" href="https://zalo.me/0365365911">Tư vấn qua Zalo</a></div><p class="dlb-prelaunch-note">Sản phẩm chưa chính thức mở bán. Thông tin giá mang tính tham khảo trước ra mắt.</p></div><div class="dlb-cost-panel"><h3>Chi phí lắp đặt hoàn thiện</h3><dl class="dlb-cost-list"><div><dt>Công lắp và căn chỉnh</dt><dd>Báo theo từng xe</dd></div><div><dt>Pát hoặc gá cố định</dt><dd>Theo kết cấu cụm đèn</dd></div><div><dt>Giắc, dây điện và phụ kiện</dt><dd>Báo riêng nếu cần</dd></div><div><dt>Kết nối DRL</dt><dd>Theo phương án lắp</dd></div><div><dt>VAT</dt><dd>Chưa bao gồm trong giá thiết bị</dd></div></dl></div></div></section>
+<section class="dlb-section" id="dlb-s3"><h2>AES Turbo BM DLB giá bao nhiêu?</h2><div class="dlb-pricing-layout"><div class="dlb-price-box"><span class="dlb-kicker">Giá thiết bị dự kiến · 12/2026</span><div class="dlb-price-value"><strong>11.000.000đ</strong><span>/cặp (2 đèn), chưa bao gồm VAT</span></div><p>Giá thiết bị tham khảo trước ra mắt là 11.000.000 đồng/cặp (2 đèn), chưa bao gồm VAT. Công lắp, pát, giắc điện và phụ kiện được báo riêng theo cấu hình từng xe. Giá áp dụng sẽ được Auto365 cập nhật khi sản phẩm chính thức mở bán.</p><div class="dlb-actions"><a class="dlb-btn primary" href="tel:0365365911">Hỏi thông tin sản phẩm</a><a class="dlb-btn alt" href="https://zalo.me/0365365911">Tư vấn qua Zalo</a></div><p class="dlb-prelaunch-note">Sản phẩm chưa chính thức mở bán. Thông tin giá mang tính tham khảo trước ra mắt.</p></div><div class="dlb-cost-panel"><h3>Chi phí lắp đặt hoàn thiện</h3><dl class="dlb-cost-list"><div><dt>Công lắp và căn chỉnh</dt><dd>Báo theo từng xe</dd></div><div><dt>Pát hoặc gá cố định</dt><dd>Theo kết cấu cụm đèn</dd></div><div><dt>Giắc, dây điện và phụ kiện</dt><dd>Báo riêng nếu cần</dd></div><div><dt>Kết nối DRL</dt><dd>Theo phương án lắp</dd></div><div><dt>VAT</dt><dd>Chưa bao gồm trong giá thiết bị</dd></div></dl><div class="dlb-cost-warranty"><div class="dlb-price-warranty"><strong>36 tháng</strong><span>Bảo hành sản phẩm theo thông tin AES Việt Nam và Auto365 cung cấp</span></div><p class="dlb-prelaunch-note">Thời hạn bảo hành sản phẩm được công bố là 36 tháng. Đơn vị tiếp nhận, điều kiện áp dụng, phạm vi công lắp và phụ kiện cần được xác nhận theo chính sách dành riêng cho Turbo BM DLB khi mở bán. Có thể liên hệ Auto365 qua hotline hoặc Zalo để được hướng dẫn đầu mối hỗ trợ.</p></div></div></div></section>
 <section class="dlb-section" id="dlb-s4"><h2>AES Turbo BM DLB khác gì so với Turbo BM?</h2><p>So với <a href="https://auto365.vn/bi-led-aes-turbo-bm">bi LED AES Turbo BM</a> tiền nhiệm, DLB có cấu hình chip LED và công suất công bố khác, đồng thời thêm DRL bên hông. Các con số này không thay thế phép đo ánh sáng trong điều kiện tương đương.</p><div aria-label="Tiêu chí" class="dlb-table-wrap" role="region" tabindex="0"><table><thead><tr><th scope="col">Tiêu chí</th><th scope="col">AES Turbo BM</th><th scope="col">AES Turbo BM DLB</th></tr></thead><tbody><tr><th scope="row">Công suất Cos</th><td>Khoảng 55W mỗi đèn</td><td>Khoảng 75W mỗi đèn</td></tr><tr><th scope="row">Công suất Pha</th><td>Khoảng 90W mỗi đèn</td><td>Khoảng 105W mỗi đèn</td></tr><tr><th scope="row">Chip LED Cos</th><td>6</td><td>6+3</td></tr><tr><th scope="row">Chip LED Pha</th><td>1+1+1</td><td>1+3+1</td></tr><tr><th scope="row">Cấu hình nhiệt màu</th><td>Có lựa chọn một màu và ba màu</td><td>Một cấu hình</td></tr><tr><th scope="row">Nhiệt màu</th><td>5500K hoặc bản 3000K/4300K/6000K</td><td>5500K</td></tr><tr><th scope="row">Tâm Pha</th><td>Elip, 5000K</td><td>Elip, 5000K</td></tr><tr><th scope="row">Lens</th><td>3.0 inch</td><td>3.0 inch</td></tr><tr><th scope="row">Tản nhiệt</th><td>Quạt kết hợp khối đồng</td><td>Quạt kết hợp khối đồng</td></tr><tr><th scope="row">DRL phía trước</th><td>Có</td><td>Có</td></tr><tr><th scope="row">DRL bên hông</th><td>Không có</td><td>Có</td></tr><tr><th scope="row">Bảo hành</th><td>36 tháng</td><td>36 tháng</td></tr></tbody></table></div><div class="dlb-table-note"><strong>Nên chọn phiên bản nào?</strong> Nếu cần giữ khả năng đổi giữa 3000K, 4300K và 6000K, Turbo BM ba nhiệt màu vẫn là lựa chọn đáng cân nhắc. Nếu ưu tiên ánh sáng chính 5500K cố định, muốn tìm hiểu cấu hình DLB cùng DRL bên hông, có thể tham khảo Turbo BM DLB. Quyết định cuối cùng cần dựa trên nhu cầu sử dụng, hình ảnh thử sáng và phương án lắp cho đúng xe.</div></section>
 <section class="dlb-section" id="dlb-s5">
 <h2>Turbo BM DLB phù hợp với nhu cầu nào?</h2>
@@ -503,7 +511,6 @@
 <details><summary>Nâng cấp Turbo BM DLB có gây chói cho xe đối diện không?</summary><p>AES Turbo BM DLB có đường cắt Cos giúp kiểm soát vùng chiếu gần, hạn chế ánh sáng hướng lên tầm mắt người đối diện. Kỹ thuật viên cần lắp đặt đúng vị trí, căn chỉnh độ cao và kiểm tra hướng chiếu Cos/Pha sau khi hoàn thiện.</p></details>
 <details><summary>Lắp Turbo BM DLB có ảnh hưởng đến đăng kiểm không?</summary><p>Việc đăng kiểm phụ thuộc vào tình trạng xe, phương án nâng cấp và các yêu cầu kỹ thuật hiện hành. Trước khi lắp Turbo BM DLB, kỹ thuật viên cần kiểm tra kết cấu cụm đèn, mức độ can thiệp và tư vấn phương án phù hợp cho từng xe.</p></details>
 <details><summary>Giá AES Turbo BM DLB đã bao gồm công lắp và VAT chưa?</summary><p>Giá thiết bị dự kiến là 11.000.000 đồng/cặp (2 đèn), chưa bao gồm VAT, công lắp, pát, giắc điện và phụ kiện. Chi phí hoàn thiện sẽ được tư vấn riêng theo cấu hình từng xe.</p></details>
-
 <details><summary>Turbo BM DLB được bảo hành bao lâu và liên hệ ai khi cần hỗ trợ?</summary><p>Thời hạn bảo hành sản phẩm được thông tin là 36 tháng. Điều kiện bảo hành, đơn vị tiếp nhận và phạm vi áp dụng cho công lắp hoặc phụ kiện cần theo chính sách riêng của Turbo BM DLB khi ra mắt. Khách hàng có thể liên hệ Auto365 qua hotline 0365 365 911 để được hướng dẫn đầu mối hỗ trợ.</p></details></div>
 </section>
 <section class="dlb-section" id="dlb-s10">
